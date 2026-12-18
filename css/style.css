@@ -326,6 +326,11 @@ section { padding: 64px 0; }
 .price-note-col li::before { content: "○"; position: absolute; left: 0; color: var(--primary-text); font-weight: 700; }
 .price-note-col strong { color: var(--primary-text); }
 
+.price-note-wide { grid-column: 1 / -1; }
+.price-note-small { font-size: 0.82rem; color: var(--ink-soft); margin-top: 8px; }
+.support-tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 16px 0 0; }
+.support-tags li { border: 1.5px solid var(--primary-text); color: var(--primary-text); border-radius: 999px; padding: 2px 12px; font-size: 0.85rem; font-weight: 700; }
+
 .mid-cta { text-align: center; margin-top: 40px; }
 .mid-cta > p:first-child { font-family: var(--font-heading); font-weight: 700; margin-bottom: 16px; }
 
